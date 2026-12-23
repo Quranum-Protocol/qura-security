@@ -1,0 +1,36 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+.npmrc
+.secrets/
+secrets/
+keystore/
+keystores/
+UTC--*
+*.pem
+*.key
+*.p12
+*.pfx
+mnemonic.txt
+seed.txt
+private-key.txt
+private_key.txt
+
+# Dependencies and local build output
+node_modules/
+artifacts/
+cache/
+out/
+broadcast/
+coverage/
+coverage.json
+typechain-types/
+*.log
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
